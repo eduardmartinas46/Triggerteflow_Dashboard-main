@@ -1,0 +1,10 @@
+adjusted-date,transaction-item-id,fnsku,sku,asin,product-name,fulfillment-center-id,quantity,reason,disposition
+2023-10-25,2348912345,X002345ABC,GARLIC-PRESS-001,B07ABCD123,Premium Stainless Steel Garlic Press,SDF1,-1,M,Damaged
+2023-10-26,2348912346,X002345XYZ,YOGA-MAT-PURPLE,B08XYZ4567,Eco Friendly Yoga Mat 6mm,TPA2,-5,M,Lost
+2023-10-27,2348912347,X002345LMN,WATER-BOTTLE-32,B09LMN8901,Insulated Water Bottle 32oz Black,ONT8,-1,E,Distributor Damaged
+2023-10-28,2348912348,X002345ABC,GARLIC-PRESS-001,B07ABCD123,Premium Stainless Steel Garlic Press,SDF1,1,F,Found
+2023-10-29,2348912349,X002345PQR,HEADPHONES-BT-01,B01PQR2345,Wireless Bluetooth Headphones Noise Cancelling,LEX2,-2,M,Damaged
+2023-10-30,2348912350,X002345XYZ,YOGA-MAT-PURPLE,B08XYZ4567,Eco Friendly Yoga Mat 6mm,TPA2,-1,Q,Unsellable Customer Return
+2023-11-01,2348912351,X002345LMN,WATER-BOTTLE-32,B09LMN8901,Insulated Water Bottle 32oz Black,ONT8,-10,M,Damaged
+2023-11-02,2348912352,X002345ABC,GARLIC-PRESS-001,B07ABCD123,Premium Stainless Steel Garlic Press,SDF1,-3,E,Distributor Damaged
+2023-11-03,2348912353,X002345PQR,HEADPHONES-BT-01,B01PQR2345,Wireless Bluetooth Headphones Noise Cancelling,LEX2,-1,J,Software Correction
